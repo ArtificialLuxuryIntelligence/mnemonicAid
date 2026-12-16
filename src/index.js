@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function () {
     4: ["r", "rr"],
     5: ["l", "ll"],
     6: ["ch", "j"],
-    7: ["k", "g", "ck", "q"],
+    7: ["k", "g", "ck", "q", "c"],
     8: ["f", "ff", "v", "th"],
     9: ["p", "b", "bb", "pp"],
   };
